@@ -1,3 +1,10 @@
+## アセット
+|種類|配置フォルダ|
+|-|-|
+|フォント|`assets/font`|
+|画像|`assets/image`|
+|BGM・効果音|`assets/sound`|
+
 ## 画面サイズ
 - `src/store/state.js`
    - layout.isMobile モバイルレイアウト設定
